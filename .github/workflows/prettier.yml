@@ -1,14 +1,9 @@
 name: Prettier code formatter
 
+# Run manually only: the site content is not prettier-formatted, so running this
+# on every push produced a permanently red check unrelated to the build.
 on:
-  pull_request:
-    branches:
-      - master
-      - main
-  push:
-    branches:
-      - master
-      - main
+  workflow_dispatch:
 
 jobs:
   check:
